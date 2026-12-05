@@ -1,5 +1,9 @@
 # Game mode runtime requirements audit
 
+For the proposed common C++ interfaces and title composition, see the
+[mode runtime reference](mode-runtime/README.md). That reference is not linked
+into the running game.
+
 This is a source-based requirements audit, not an implementation or a decision
 about SDL versions or replacement libraries. It records the capabilities needed
 to replace the current execution paths with understandable runtime classes.
@@ -61,8 +65,8 @@ Evidence: [conversation](../../sc2/src/uqm/conversation.hpp),
 [fleet setup](../../sc2/src/uqm/supermelee/melee.cpp),
 [outfitting](../../sc2/src/uqm/outfit.c),
 [shipyard](../../sc2/src/uqm/shipyard.c),
-[cutscenes](../../sc2/src/uqm/fmv.c), and
-[credits](../../sc2/src/uqm/credits.c).
+[cutscenes](../../sc2/src/uqm/fmv.cpp), and
+[credits](../../sc2/src/uqm/credits.cpp).
 
 ## Audio mix requirements
 
